@@ -16,9 +16,6 @@ Zombie Shooter is a 3D shooting game developed using Unity. The player fights ag
 - Shooting mechanics
 - Interactive gameplay
 
-## Screenshots
-Add gameplay screenshots here.
-
 ## Project Structure
 - Assets – Game assets, scripts and scenes
 - Packages – Unity packages
